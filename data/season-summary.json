@@ -628,5 +628,40 @@
       "lap": "42"
     },
     "winner_time": "1:35:16.650"
+  },
+  "r19": {
+    "round": 19,
+    "name": "Mexico City Grand Prix",
+    "date": "2026-11-01",
+    "circuit": "Autódromo Hermanos Rodríguez",
+    "podium": [
+      {
+        "pos": 1,
+        "driver": "Verstappen",
+        "team": "Red Bull"
+      },
+      {
+        "pos": 2,
+        "driver": "Hamilton",
+        "team": "Ferrari"
+      },
+      {
+        "pos": 3,
+        "driver": "Antonelli",
+        "team": "Mercedes"
+      }
+    ],
+    "pole": {
+      "driver": "Hamilton",
+      "team": "Ferrari",
+      "time": "1:16.514"
+    },
+    "fastest_lap": {
+      "driver": "Hamilton",
+      "team": "Ferrari",
+      "time": "1:19.268",
+      "lap": "50"
+    },
+    "winner_time": "2:20:28.772"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-10-27T16:31:46+00:00",
+  "generated_utc": "2026-11-04T13:18:12+00:00",
   "methodology": "Mechanical/electrical DNFs derived from official race classification status field. Excludes: Finished, Collision, Damage, Accident, Spun off, Withdrew, Did not start, +N Lap, 107% rule, Disqualified. Source: Jolpica Ergast mirror (F1 official).",
   "rounds_covered": [
     {
@@ -91,12 +91,17 @@
       "round": 18,
       "name": "United States Grand Prix",
       "date": "2026-10-25"
+    },
+    {
+      "round": 19,
+      "name": "Mexico City Grand Prix",
+      "date": "2026-11-01"
     }
   ],
   "teams": [
     {
       "team_id": "aston_martin",
-      "issue_count": 17,
+      "issue_count": 19,
       "issues": [
         {
           "round": 1,
@@ -301,12 +306,36 @@
           "status": "Retired",
           "laps_completed": "36",
           "classification_position": "R"
+        },
+        {
+          "round": 19,
+          "race": "Mexico City Grand Prix",
+          "date": "2026-11-01",
+          "driver_id": "alonso",
+          "driver_name": "Fernando Alonso",
+          "permanent_number": "14",
+          "car_number": "14",
+          "status": "Retired",
+          "laps_completed": "5",
+          "classification_position": "R"
+        },
+        {
+          "round": 19,
+          "race": "Mexico City Grand Prix",
+          "date": "2026-11-01",
+          "driver_id": "stroll",
+          "driver_name": "Lance Stroll",
+          "permanent_number": "18",
+          "car_number": "18",
+          "status": "Retired",
+          "laps_completed": "5",
+          "classification_position": "R"
         }
       ]
     },
     {
       "team_id": "cadillac",
-      "issue_count": 14,
+      "issue_count": 15,
       "issues": [
         {
           "round": 1,
@@ -475,6 +504,18 @@
           "status": "Retired",
           "laps_completed": "48",
           "classification_position": "R"
+        },
+        {
+          "round": 19,
+          "race": "Mexico City Grand Prix",
+          "date": "2026-11-01",
+          "driver_id": "bottas",
+          "driver_name": "Valtteri Bottas",
+          "permanent_number": "77",
+          "car_number": "77",
+          "status": "Retired",
+          "laps_completed": "42",
+          "classification_position": "R"
         }
       ]
     },
@@ -594,7 +635,7 @@
     },
     {
       "team_id": "haas",
-      "issue_count": 6,
+      "issue_count": 7,
       "issues": [
         {
           "round": 3,
@@ -666,6 +707,18 @@
           "car_number": "87",
           "status": "Retired",
           "laps_completed": "24",
+          "classification_position": "R"
+        },
+        {
+          "round": 19,
+          "race": "Mexico City Grand Prix",
+          "date": "2026-11-01",
+          "driver_id": "bearman",
+          "driver_name": "Oliver Bearman",
+          "permanent_number": "87",
+          "car_number": "87",
+          "status": "Retired",
+          "laps_completed": "47",
           "classification_position": "R"
         }
       ]
@@ -1032,7 +1085,7 @@
     },
     {
       "team_id": "rb",
-      "issue_count": 1,
+      "issue_count": 2,
       "issues": [
         {
           "round": 4,
@@ -1044,6 +1097,18 @@
           "car_number": "30",
           "status": "Retired",
           "laps_completed": "6",
+          "classification_position": "R"
+        },
+        {
+          "round": 19,
+          "race": "Mexico City Grand Prix",
+          "date": "2026-11-01",
+          "driver_id": "arvid_lindblad",
+          "driver_name": "Arvid Lindblad",
+          "permanent_number": "41",
+          "car_number": "41",
+          "status": "Retired",
+          "laps_completed": "58",
           "classification_position": "R"
         }
       ]
