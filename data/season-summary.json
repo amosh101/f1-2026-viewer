@@ -663,5 +663,40 @@
       "lap": "50"
     },
     "winner_time": "2:20:28.772"
+  },
+  "r20": {
+    "round": 20,
+    "name": "Brazilian Grand Prix",
+    "date": "2026-11-08",
+    "circuit": "Autódromo José Carlos Pace",
+    "podium": [
+      {
+        "pos": 1,
+        "driver": "Norris",
+        "team": "McLaren"
+      },
+      {
+        "pos": 2,
+        "driver": "Verstappen",
+        "team": "Red Bull"
+      },
+      {
+        "pos": 3,
+        "driver": "Hadjar",
+        "team": "Red Bull"
+      }
+    ],
+    "pole": {
+      "driver": "Norris",
+      "team": "McLaren",
+      "time": "1:27.470"
+    },
+    "fastest_lap": {
+      "driver": "Antonelli",
+      "team": "Mercedes",
+      "time": "1:12.689",
+      "lap": "55"
+    },
+    "winner_time": "1:35:23.504"
   }
 }

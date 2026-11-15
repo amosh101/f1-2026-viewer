@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-04T13:18:12+00:00",
+  "generated_utc": "2026-11-15T21:00:57+00:00",
   "methodology": "Mechanical/electrical DNFs derived from official race classification status field. Excludes: Finished, Collision, Damage, Accident, Spun off, Withdrew, Did not start, +N Lap, 107% rule, Disqualified. Source: Jolpica Ergast mirror (F1 official).",
   "rounds_covered": [
     {
@@ -96,12 +96,17 @@
       "round": 19,
       "name": "Mexico City Grand Prix",
       "date": "2026-11-01"
+    },
+    {
+      "round": 20,
+      "name": "Brazilian Grand Prix",
+      "date": "2026-11-08"
     }
   ],
   "teams": [
     {
       "team_id": "aston_martin",
-      "issue_count": 19,
+      "issue_count": 20,
       "issues": [
         {
           "round": 1,
@@ -329,6 +334,18 @@
           "car_number": "18",
           "status": "Retired",
           "laps_completed": "5",
+          "classification_position": "R"
+        },
+        {
+          "round": 20,
+          "race": "Brazilian Grand Prix",
+          "date": "2026-11-08",
+          "driver_id": "stroll",
+          "driver_name": "Lance Stroll",
+          "permanent_number": "18",
+          "car_number": "18",
+          "status": "Retired",
+          "laps_completed": "30",
           "classification_position": "R"
         }
       ]
