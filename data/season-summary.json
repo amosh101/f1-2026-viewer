@@ -698,5 +698,40 @@
       "lap": "55"
     },
     "winner_time": "1:35:23.504"
+  },
+  "r21": {
+    "round": 21,
+    "name": "Las Vegas Grand Prix",
+    "date": "2026-11-22",
+    "circuit": "Las Vegas Strip Street Circuit",
+    "podium": [
+      {
+        "pos": 1,
+        "driver": "Verstappen",
+        "team": "Red Bull"
+      },
+      {
+        "pos": 2,
+        "driver": "Norris",
+        "team": "McLaren"
+      },
+      {
+        "pos": 3,
+        "driver": "Piastri",
+        "team": "McLaren"
+      }
+    ],
+    "pole": {
+      "driver": "Antonelli",
+      "team": "Mercedes",
+      "time": "1:33.893"
+    },
+    "fastest_lap": {
+      "driver": "Lawson",
+      "team": "RB F1 Team",
+      "time": "1:35.591",
+      "lap": "50"
+    },
+    "winner_time": "1:27:39.624"
   }
 }

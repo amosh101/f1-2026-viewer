@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-15T21:00:57+00:00",
+  "generated_utc": "2026-11-22T21:01:02+00:00",
   "methodology": "Mechanical/electrical DNFs derived from official race classification status field. Excludes: Finished, Collision, Damage, Accident, Spun off, Withdrew, Did not start, +N Lap, 107% rule, Disqualified. Source: Jolpica Ergast mirror (F1 official).",
   "rounds_covered": [
     {
@@ -101,12 +101,17 @@
       "round": 20,
       "name": "Brazilian Grand Prix",
       "date": "2026-11-08"
+    },
+    {
+      "round": 21,
+      "name": "Las Vegas Grand Prix",
+      "date": "2026-11-22"
     }
   ],
   "teams": [
     {
       "team_id": "aston_martin",
-      "issue_count": 20,
+      "issue_count": 21,
       "issues": [
         {
           "round": 1,
@@ -347,12 +352,24 @@
           "status": "Retired",
           "laps_completed": "30",
           "classification_position": "R"
+        },
+        {
+          "round": 21,
+          "race": "Las Vegas Grand Prix",
+          "date": "2026-11-22",
+          "driver_id": "alonso",
+          "driver_name": "Fernando Alonso",
+          "permanent_number": "14",
+          "car_number": "14",
+          "status": "Retired",
+          "laps_completed": "49",
+          "classification_position": "19"
         }
       ]
     },
     {
       "team_id": "cadillac",
-      "issue_count": 15,
+      "issue_count": 16,
       "issues": [
         {
           "round": 1,
@@ -532,6 +549,18 @@
           "car_number": "77",
           "status": "Retired",
           "laps_completed": "42",
+          "classification_position": "R"
+        },
+        {
+          "round": 21,
+          "race": "Las Vegas Grand Prix",
+          "date": "2026-11-22",
+          "driver_id": "perez",
+          "driver_name": "Sergio Pérez",
+          "permanent_number": "11",
+          "car_number": "11",
+          "status": "Retired",
+          "laps_completed": "17",
           "classification_position": "R"
         }
       ]
@@ -1102,7 +1131,7 @@
     },
     {
       "team_id": "rb",
-      "issue_count": 2,
+      "issue_count": 3,
       "issues": [
         {
           "round": 4,
@@ -1126,6 +1155,18 @@
           "car_number": "41",
           "status": "Retired",
           "laps_completed": "58",
+          "classification_position": "R"
+        },
+        {
+          "round": 21,
+          "race": "Las Vegas Grand Prix",
+          "date": "2026-11-22",
+          "driver_id": "arvid_lindblad",
+          "driver_name": "Arvid Lindblad",
+          "permanent_number": "41",
+          "car_number": "41",
+          "status": "Retired",
+          "laps_completed": "19",
           "classification_position": "R"
         }
       ]
