@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-11-22T21:01:45.434676+00:00",
+  "generated_utc": "2026-11-29T21:03:35.924940+00:00",
   "methodology": "Verbatim article paragraphs are sent to minimax-m3 (via ollama-cloud) for structured spec extraction. The LLM is asked to identify the team's specific technical specification or design change for each (team, part) pair. Specs are rejected if the LLM's confidence is below 0.35, if the spec text doesn't mention the team or the part, or if the article text doesn't actually support the claim. (team, part) pairs without a valid spec are simply absent from the output. The page falls back to the regulation-level INTERPRETATION_DEFAULT for those pairs.",
   "llm": {
     "provider": "ollama-cloud",

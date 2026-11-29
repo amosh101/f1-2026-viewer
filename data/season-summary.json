@@ -733,5 +733,40 @@
       "lap": "50"
     },
     "winner_time": "1:27:39.624"
+  },
+  "r22": {
+    "round": 22,
+    "name": "Qatar Grand Prix",
+    "date": "2026-11-29",
+    "circuit": "Lusail International Circuit",
+    "podium": [
+      {
+        "pos": 1,
+        "driver": "Antonelli",
+        "team": "Mercedes"
+      },
+      {
+        "pos": 2,
+        "driver": "Russell",
+        "team": "Mercedes"
+      },
+      {
+        "pos": 3,
+        "driver": "Piastri",
+        "team": "McLaren"
+      }
+    ],
+    "pole": {
+      "driver": "Russell",
+      "team": "Mercedes",
+      "time": ""
+    },
+    "fastest_lap": {
+      "driver": "Antonelli",
+      "team": "Mercedes",
+      "time": "1:25.407",
+      "lap": "37"
+    },
+    "winner_time": "1:23:58.209"
   }
 }

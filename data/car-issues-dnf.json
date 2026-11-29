@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-22T21:01:02+00:00",
+  "generated_utc": "2026-11-29T21:02:51+00:00",
   "methodology": "Mechanical/electrical DNFs derived from official race classification status field. Excludes: Finished, Collision, Damage, Accident, Spun off, Withdrew, Did not start, +N Lap, 107% rule, Disqualified. Source: Jolpica Ergast mirror (F1 official).",
   "rounds_covered": [
     {
@@ -106,12 +106,17 @@
       "round": 21,
       "name": "Las Vegas Grand Prix",
       "date": "2026-11-22"
+    },
+    {
+      "round": 22,
+      "name": "Qatar Grand Prix",
+      "date": "2026-11-29"
     }
   ],
   "teams": [
     {
       "team_id": "aston_martin",
-      "issue_count": 21,
+      "issue_count": 23,
       "issues": [
         {
           "round": 1,
@@ -364,6 +369,30 @@
           "status": "Retired",
           "laps_completed": "49",
           "classification_position": "19"
+        },
+        {
+          "round": 22,
+          "race": "Qatar Grand Prix",
+          "date": "2026-11-29",
+          "driver_id": "alonso",
+          "driver_name": "Fernando Alonso",
+          "permanent_number": "14",
+          "car_number": "14",
+          "status": "Retired",
+          "laps_completed": "34",
+          "classification_position": "R"
+        },
+        {
+          "round": 22,
+          "race": "Qatar Grand Prix",
+          "date": "2026-11-29",
+          "driver_id": "stroll",
+          "driver_name": "Lance Stroll",
+          "permanent_number": "18",
+          "car_number": "18",
+          "status": "Retired",
+          "laps_completed": "25",
+          "classification_position": "R"
         }
       ]
     },
@@ -1131,7 +1160,7 @@
     },
     {
       "team_id": "rb",
-      "issue_count": 3,
+      "issue_count": 4,
       "issues": [
         {
           "round": 4,
@@ -1167,6 +1196,18 @@
           "car_number": "41",
           "status": "Retired",
           "laps_completed": "19",
+          "classification_position": "R"
+        },
+        {
+          "round": 22,
+          "race": "Qatar Grand Prix",
+          "date": "2026-11-29",
+          "driver_id": "arvid_lindblad",
+          "driver_name": "Arvid Lindblad",
+          "permanent_number": "41",
+          "car_number": "41",
+          "status": "Retired",
+          "laps_completed": "12",
           "classification_position": "R"
         }
       ]
