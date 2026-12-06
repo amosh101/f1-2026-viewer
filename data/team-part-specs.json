@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-11-29T21:03:35.924940+00:00",
+  "generated_utc": "2026-12-06T21:05:13.140933+00:00",
   "methodology": "Verbatim article paragraphs are sent to minimax-m3 (via ollama-cloud) for structured spec extraction. The LLM is asked to identify the team's specific technical specification or design change for each (team, part) pair. Specs are rejected if the LLM's confidence is below 0.35, if the spec text doesn't mention the team or the part, or if the article text doesn't actually support the claim. (team, part) pairs without a valid spec are simply absent from the output. The page falls back to the regulation-level INTERPRETATION_DEFAULT for those pairs.",
   "llm": {
     "provider": "ollama-cloud",
@@ -8,5 +8,110 @@
   },
   "sources_crawled": 40,
   "sources_failed": 1,
-  "specs": []
+  "specs": [
+    {
+      "team_id": "alpine",
+      "part_id": "powerUnit",
+      "spec": "Alpine is initially running an older Mercedes power unit spec and will receive the latest updated engine specification in time for the Melbourne race, as confirmed by Briatore.",
+      "advantage_or_issue": "issue",
+      "confidence": 0.85,
+      "source": {
+        "outlet": "F1 Technical",
+        "author": "f1technical forum contributors",
+        "date": "2026-06-08",
+        "url": "https://www.f1technical.net/forum/viewtopic.php?t=32486"
+      }
+    },
+    {
+      "team_id": "aston_martin",
+      "part_id": "powerUnit",
+      "spec": "Secured Honda as exclusive works power unit supplier via Honda Racing Corporation, ending Honda's prior relationship with Red Bull Racing.",
+      "advantage_or_issue": "stated",
+      "confidence": 0.85,
+      "source": {
+        "outlet": "Wikipedia",
+        "author": "Wikipedia editors",
+        "date": "2026-06-08",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    },
+    {
+      "team_id": "audi",
+      "part_id": "powerUnit",
+      "spec": "Entered as a works team with its own power unit, marking Audi's debut as an engine manufacturer in Formula One coinciding with the 2026 engine regulation changes.",
+      "advantage_or_issue": "stated",
+      "confidence": 0.85,
+      "source": {
+        "outlet": "Wikipedia",
+        "author": "Wikipedia editors",
+        "date": "2026-06-08",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    },
+    {
+      "team_id": "ferrari",
+      "part_id": "diffuser",
+      "spec": "Ferrari SF-26 features a hole in the diffuser, visually similar to the design approach used by Mercedes, indicating design convergence between the two teams.",
+      "advantage_or_issue": "stated",
+      "confidence": 0.5,
+      "source": {
+        "outlet": "F1 Technical",
+        "author": "f1technical forum contributors",
+        "date": "2026-06-08",
+        "url": "https://www.f1technical.net/forum/viewtopic.php?t=32455"
+      }
+    },
+    {
+      "team_id": "mclaren",
+      "part_id": "powerUnit",
+      "spec": "Power unit anomaly experienced by Norris during the race that had not presented itself previously, prompting extensive review with engine partner Mercedes.",
+      "advantage_or_issue": "issue",
+      "confidence": 0.8,
+      "source": {
+        "outlet": "The Race",
+        "author": "Josh Suttill, Jon Noble, Jack Cozens, Scott Mitchell-Malm",
+        "date": "2026-06-08",
+        "url": "https://www.the-race.com/formula-1/f1-2026-monaco-grand-prix-everything-we-learned/"
+      }
+    },
+    {
+      "team_id": "mercedes",
+      "part_id": "powerUnit",
+      "spec": "Application of NANOSLIDE coating technology (developed by Daimler from 2000, protected by 90+ patent families) to the cylinder bore liners of the new Mercedes F1 V6 Turbo power unit, to reduce friction between piston and bore liner — identified as one of the single biggest sources of friction in the engine.",
+      "advantage_or_issue": "advantage",
+      "confidence": 0.85,
+      "source": {
+        "outlet": "F1 Technical",
+        "author": "f1technical forum contributors",
+        "date": "2026-06-08",
+        "url": "https://www.f1technical.net/forum/viewtopic.php?t=23688"
+      }
+    },
+    {
+      "team_id": "red_bull",
+      "part_id": "powerUnit",
+      "spec": "Powered by Red Bull Powertrains in partnership with Ford, which returned to Formula One as an engine supplier for the first time since 2004.",
+      "advantage_or_issue": "stated",
+      "confidence": 0.8,
+      "source": {
+        "outlet": "Wikipedia",
+        "author": "Wikipedia editors",
+        "date": "2026-06-08",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    },
+    {
+      "team_id": "williams",
+      "part_id": "battery",
+      "spec": "Battery deployment issue affecting energy deployment during the race, requiring Albon to manage deployment and leaving him vulnerable to cars behind.",
+      "advantage_or_issue": "issue",
+      "confidence": 0.75,
+      "source": {
+        "outlet": "The Race",
+        "author": "Josh Suttill, Jon Noble, Jack Cozens, Scott Mitchell-Malm",
+        "date": "2026-06-08",
+        "url": "https://www.the-race.com/formula-1/f1-2026-monaco-grand-prix-everything-we-learned/"
+      }
+    }
+  ]
 }

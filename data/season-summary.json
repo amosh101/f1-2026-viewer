@@ -768,5 +768,40 @@
       "lap": "37"
     },
     "winner_time": "1:23:58.209"
+  },
+  "r23": {
+    "round": 23,
+    "name": "Abu Dhabi Grand Prix",
+    "date": "2026-12-06",
+    "circuit": "Yas Marina Circuit",
+    "podium": [
+      {
+        "pos": 1,
+        "driver": "Verstappen",
+        "team": "Red Bull"
+      },
+      {
+        "pos": 2,
+        "driver": "Piastri",
+        "team": "McLaren"
+      },
+      {
+        "pos": 3,
+        "driver": "Antonelli",
+        "team": "Mercedes"
+      }
+    ],
+    "pole": {
+      "driver": "Hadjar",
+      "team": "Red Bull",
+      "time": "1:23.956"
+    },
+    "fastest_lap": {
+      "driver": "Verstappen",
+      "team": "Red Bull",
+      "time": "1:27.335",
+      "lap": "36"
+    },
+    "winner_time": "1:27:36.635"
   }
 }

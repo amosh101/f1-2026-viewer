@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-29T21:02:51+00:00",
+  "generated_utc": "2026-12-06T21:02:51+00:00",
   "methodology": "Mechanical/electrical DNFs derived from official race classification status field. Excludes: Finished, Collision, Damage, Accident, Spun off, Withdrew, Did not start, +N Lap, 107% rule, Disqualified. Source: Jolpica Ergast mirror (F1 official).",
   "rounds_covered": [
     {
@@ -111,6 +111,11 @@
       "round": 22,
       "name": "Qatar Grand Prix",
       "date": "2026-11-29"
+    },
+    {
+      "round": 23,
+      "name": "Abu Dhabi Grand Prix",
+      "date": "2026-12-06"
     }
   ],
   "teams": [
@@ -398,7 +403,7 @@
     },
     {
       "team_id": "cadillac",
-      "issue_count": 16,
+      "issue_count": 17,
       "issues": [
         {
           "round": 1,
@@ -590,6 +595,18 @@
           "car_number": "11",
           "status": "Retired",
           "laps_completed": "17",
+          "classification_position": "R"
+        },
+        {
+          "round": 23,
+          "race": "Abu Dhabi Grand Prix",
+          "date": "2026-12-06",
+          "driver_id": "bottas",
+          "driver_name": "Valtteri Bottas",
+          "permanent_number": "77",
+          "car_number": "77",
+          "status": "Retired",
+          "laps_completed": "23",
           "classification_position": "R"
         }
       ]
@@ -944,7 +961,7 @@
     },
     {
       "team_id": "audi",
-      "issue_count": 4,
+      "issue_count": 5,
       "issues": [
         {
           "round": 4,
@@ -992,6 +1009,84 @@
           "car_number": "5",
           "status": "Retired",
           "laps_completed": "7",
+          "classification_position": "R"
+        },
+        {
+          "round": 23,
+          "race": "Abu Dhabi Grand Prix",
+          "date": "2026-12-06",
+          "driver_id": "bortoleto",
+          "driver_name": "Gabriel Bortoleto",
+          "permanent_number": "5",
+          "car_number": "5",
+          "status": "Retired",
+          "laps_completed": "36",
+          "classification_position": "R"
+        }
+      ]
+    },
+    {
+      "team_id": "rb",
+      "issue_count": 5,
+      "issues": [
+        {
+          "round": 4,
+          "race": "Miami Grand Prix",
+          "date": "2026-05-03",
+          "driver_id": "lawson",
+          "driver_name": "Liam Lawson",
+          "permanent_number": "30",
+          "car_number": "30",
+          "status": "Retired",
+          "laps_completed": "6",
+          "classification_position": "R"
+        },
+        {
+          "round": 19,
+          "race": "Mexico City Grand Prix",
+          "date": "2026-11-01",
+          "driver_id": "arvid_lindblad",
+          "driver_name": "Arvid Lindblad",
+          "permanent_number": "41",
+          "car_number": "41",
+          "status": "Retired",
+          "laps_completed": "58",
+          "classification_position": "R"
+        },
+        {
+          "round": 21,
+          "race": "Las Vegas Grand Prix",
+          "date": "2026-11-22",
+          "driver_id": "arvid_lindblad",
+          "driver_name": "Arvid Lindblad",
+          "permanent_number": "41",
+          "car_number": "41",
+          "status": "Retired",
+          "laps_completed": "19",
+          "classification_position": "R"
+        },
+        {
+          "round": 22,
+          "race": "Qatar Grand Prix",
+          "date": "2026-11-29",
+          "driver_id": "arvid_lindblad",
+          "driver_name": "Arvid Lindblad",
+          "permanent_number": "41",
+          "car_number": "41",
+          "status": "Retired",
+          "laps_completed": "12",
+          "classification_position": "R"
+        },
+        {
+          "round": 23,
+          "race": "Abu Dhabi Grand Prix",
+          "date": "2026-12-06",
+          "driver_id": "arvid_lindblad",
+          "driver_name": "Arvid Lindblad",
+          "permanent_number": "41",
+          "car_number": "41",
+          "status": "Retired",
+          "laps_completed": "0",
           "classification_position": "R"
         }
       ]
@@ -1155,60 +1250,6 @@
           "status": "Retired",
           "laps_completed": "49",
           "classification_position": "20"
-        }
-      ]
-    },
-    {
-      "team_id": "rb",
-      "issue_count": 4,
-      "issues": [
-        {
-          "round": 4,
-          "race": "Miami Grand Prix",
-          "date": "2026-05-03",
-          "driver_id": "lawson",
-          "driver_name": "Liam Lawson",
-          "permanent_number": "30",
-          "car_number": "30",
-          "status": "Retired",
-          "laps_completed": "6",
-          "classification_position": "R"
-        },
-        {
-          "round": 19,
-          "race": "Mexico City Grand Prix",
-          "date": "2026-11-01",
-          "driver_id": "arvid_lindblad",
-          "driver_name": "Arvid Lindblad",
-          "permanent_number": "41",
-          "car_number": "41",
-          "status": "Retired",
-          "laps_completed": "58",
-          "classification_position": "R"
-        },
-        {
-          "round": 21,
-          "race": "Las Vegas Grand Prix",
-          "date": "2026-11-22",
-          "driver_id": "arvid_lindblad",
-          "driver_name": "Arvid Lindblad",
-          "permanent_number": "41",
-          "car_number": "41",
-          "status": "Retired",
-          "laps_completed": "19",
-          "classification_position": "R"
-        },
-        {
-          "round": 22,
-          "race": "Qatar Grand Prix",
-          "date": "2026-11-29",
-          "driver_id": "arvid_lindblad",
-          "driver_name": "Arvid Lindblad",
-          "permanent_number": "41",
-          "car_number": "41",
-          "status": "Retired",
-          "laps_completed": "12",
-          "classification_position": "R"
         }
       ]
     }
