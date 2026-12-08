@@ -167,7 +167,8 @@ def pace_for_round(race_doc: dict[str, Any], qual_doc: dict[str, Any] | None) ->
     qual_by_driver: dict[str, dict[str, Any]] = {}
     pole_time_s = None
     if qual_doc:
-        q_results = qual_doc["MRData"]["RaceTable"]["Races"][0].get("QualifyingResults", [])
+        q_races = (qual_doc.get("MRData") or {}).get("RaceTable", {}).get("Races", [])
+        q_results = q_races[0].get("QualifyingResults", []) if q_races else []
         for q in q_results:
             qd = q.get("Driver", {})
             qtime = q.get("Q3") or q.get("Q2") or q.get("Q1")
@@ -360,6 +361,12 @@ def main() -> int:
         qual_path = DATA_DIR / f"{slug}-qualifying.json"
         race_doc = load_json(path)
         if not race_doc:
+            continue
+        r_races = (race_doc.get("MRData") or {}).get("RaceTable", {}).get("Races", [])
+        if not r_races:
+            # Ergast mirror lag can leave a total=0 stub behind; an empty
+            # Races list is not a race — skip instead of crashing (2026-11-01).
+            logger.warning("skipping %s: empty Races (mirror has no results yet)", path.name)
             continue
         qual_doc = load_json(qual_path) if qual_path.exists() else None
         rounds.append(pace_for_round(race_doc, qual_doc))

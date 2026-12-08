@@ -172,6 +172,22 @@ def write_json_atomic(path: Path, obj: Any, logger: logging.Logger) -> bool:
     return True
 
 
+def _round_doc_has_data(doc: dict[str, Any] | None, leaf_key: str) -> bool:
+    """True if doc has Races[0] with a non-empty leaf list (Results / QualifyingResults).
+
+    Ergast mirrors can lag race results by hours around race day (the 2026-11-01
+    cron wrote a total=0 stub for R19 which then killed derive_pace downstream).
+    Never write a doc whose Races/R* list is empty — downstream consumers and
+    the viewer treat it as real data.
+    """
+    if not doc:
+        return False
+    races = (doc.get("MRData") or {}).get("RaceTable", {}).get("Races", [])
+    if not races:
+        return False
+    return bool(races[0].get(leaf_key))
+
+
 # ---------- main work ----------
 def fetch_season(logger: logging.Logger) -> list[dict[str, Any]]:
     """Get the 2026 season schedule."""
@@ -242,6 +258,13 @@ def fetch_round_files(
     except Exception as e:
         logger.error("results fetch failed for R%s: %s", rnd, e)
         return None, None
+    if not _round_doc_has_data(results, "Results"):
+        logger.warning(
+            "R%s: ergast mirror has no race results yet (total=%s) — "
+            "not writing an empty stub; existing file (if any) preserved",
+            rnd, (results.get("MRData") or {}).get("total") if results else "?",
+        )
+        return None, None
     if not dry_run:
         path = DATA_DIR / f"r{rnd}-{slug}.json"
         write_json_atomic(path, results, logger)
@@ -262,6 +285,12 @@ def fetch_round_files(
         logger.error("qualifying fetch failed for R%s: %s", rnd, e)
         qualifying = None
 
+    if qualifying and not _round_doc_has_data(qualifying, "QualifyingResults"):
+        logger.warning(
+            "R%s: qualifying doc has no QualifyingResults — not writing an empty stub",
+            rnd,
+        )
+        qualifying = None
     if qualifying and not dry_run:
         path = DATA_DIR / f"r{rnd}-{slug}-qualifying.json"
         write_json_atomic(path, qualifying, logger)
