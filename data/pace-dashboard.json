@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T21:02:51+00:00",
+  "generated_utc": "2026-12-13T21:02:48+00:00",
   "methodology": "Per-team pace statistics derived from official race classification + qualifying JSONs. Pace = total_race_time / laps_completed, where total_race_time is reconstructed from winner_time + gap_to_winner. Only drivers who Finished contribute to pace aggregates. DNFs, +N Lap, and 107% classified drivers carry no pace figure. Best Q time is the best of Q3 (or Q2 / Q1 if no Q3). This is RACE AVERAGE pace; stint-level analysis (e.g. tyre-offset) requires per-lap telemetry, which is not available from Jolpica. See also: OpenF1 laps/stints endpoints currently return 404 for 2026 sessions; revisit when available.",
   "rounds_covered": [
     {
@@ -135,7 +135,7 @@
       "circuit": "Lusail International Circuit",
       "laps": 57,
       "winner_time_str": "1:23:58.209",
-      "pole_time_str": null
+      "pole_time_str": "1:21.695"
     },
     {
       "round": 23,
@@ -1032,10 +1032,10 @@
                 "best_lap_rank": 1,
                 "pace_avg_s": 88.39,
                 "pace_delta_to_winner_s": 0.0,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:21.823",
+                "q_best_s": 81.823,
                 "q_pos": 2,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 0.128
               },
               {
                 "driver_id": "russell",
@@ -1054,16 +1054,16 @@
                 "best_lap_rank": 5,
                 "pace_avg_s": 88.942,
                 "pace_delta_to_winner_s": 0.552,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:21.695",
+                "q_best_s": 81.695,
                 "q_pos": 1,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 0.0
               }
             ],
             "teammate_delta_s": 0.552,
             "teammate_faster": "Andrea Kimi Antonelli",
             "best_q_pos": 1,
-            "best_q_gap_to_pole_s": null,
+            "best_q_gap_to_pole_s": 0.0,
             "avg_q_pos": 1.5
           },
           {
@@ -1100,8 +1100,8 @@
                 "car_number": "63",
                 "team_id": "mercedes",
                 "team_name": "Mercedes",
-                "pos": 5,
-                "pos_text": "5",
+                "pos": 4,
+                "pos_text": "4",
                 "grid": 3,
                 "laps": 58,
                 "status": "Finished",
@@ -2338,10 +2338,10 @@
                 "best_lap_rank": 8,
                 "pace_avg_s": 89.399,
                 "pace_delta_to_winner_s": 1.009,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:23.108",
+                "q_best_s": 83.108,
                 "q_pos": 9,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 1.413
               },
               {
                 "driver_id": "leclerc",
@@ -2360,16 +2360,16 @@
                 "best_lap_rank": 6,
                 "pace_avg_s": 89.407,
                 "pace_delta_to_winner_s": 1.018,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:22.955",
+                "q_best_s": 82.955,
                 "q_pos": 7,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 1.26
               }
             ],
             "teammate_delta_s": 0.008,
             "teammate_faster": "Lewis Hamilton",
             "best_q_pos": 7,
-            "best_q_gap_to_pole_s": null,
+            "best_q_gap_to_pole_s": 1.26,
             "avg_q_pos": 8.0
           },
           {
@@ -2833,9 +2833,9 @@
         "best_lap_str": "1:10.595",
         "best_qual_s": 66.502,
         "best_qual_str": "1:06.502",
-        "avg_pace_delta_to_winner_s": 0.405,
+        "avg_pace_delta_to_winner_s": 0.408,
         "median_position": 5,
-        "avg_teammate_delta_s": 0.318,
+        "avg_teammate_delta_s": 0.323,
         "max_teammate_delta_s": 1.592,
         "by_round": [
           {
@@ -3644,10 +3644,10 @@
                 "best_lap_rank": 7,
                 "pace_avg_s": 88.969,
                 "pace_delta_to_winner_s": 0.579,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:22.245",
+                "q_best_s": 82.245,
                 "q_pos": 4,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 0.55
               },
               {
                 "driver_id": "norris",
@@ -3666,16 +3666,16 @@
                 "best_lap_rank": 3,
                 "pace_avg_s": 89.076,
                 "pace_delta_to_winner_s": 0.687,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:22.175",
+                "q_best_s": 82.175,
                 "q_pos": 3,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 0.48
               }
             ],
             "teammate_delta_s": 0.107,
             "teammate_faster": "Oscar Piastri",
             "best_q_pos": 3,
-            "best_q_gap_to_pole_s": null,
+            "best_q_gap_to_pole_s": 0.48,
             "avg_q_pos": 3.5
           },
           {
@@ -3712,23 +3712,23 @@
                 "car_number": "1",
                 "team_id": "mclaren",
                 "team_name": "McLaren",
-                "pos": 4,
-                "pos_text": "4",
+                "pos": 5,
+                "pos_text": "5",
                 "grid": 7,
                 "laps": 58,
                 "status": "Finished",
                 "best_lap_s": 87.949,
                 "best_lap_str": "1:27.949",
                 "best_lap_rank": 4,
-                "pace_avg_s": 90.783,
-                "pace_delta_to_winner_s": 0.152,
+                "pace_avg_s": 90.869,
+                "pace_delta_to_winner_s": 0.238,
                 "q_best_str": "1:24.309",
                 "q_best_s": 84.309,
                 "q_pos": 7,
                 "q_gap_to_pole_s": 0.353
               }
             ],
-            "teammate_delta_s": 0.123,
+            "teammate_delta_s": 0.209,
             "teammate_faster": "Oscar Piastri",
             "best_q_pos": 5,
             "best_q_gap_to_pole_s": 0.266,
@@ -4950,10 +4950,10 @@
                 "best_lap_rank": 2,
                 "pace_avg_s": 88.991,
                 "pace_delta_to_winner_s": 0.601,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:22.332",
+                "q_best_s": 82.332,
                 "q_pos": 6,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 0.637
               },
               {
                 "driver_id": "hadjar",
@@ -4972,16 +4972,16 @@
                 "best_lap_rank": 4,
                 "pace_avg_s": 89.43,
                 "pace_delta_to_winner_s": 1.041,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:22.291",
+                "q_best_s": 82.291,
                 "q_pos": 5,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 0.596
               }
             ],
             "teammate_delta_s": 0.439,
             "teammate_faster": "Max Verstappen",
             "best_q_pos": 5,
-            "best_q_gap_to_pole_s": null,
+            "best_q_gap_to_pole_s": 0.596,
             "avg_q_pos": 5.5
           },
           {
@@ -6256,10 +6256,10 @@
                 "best_lap_rank": 14,
                 "pace_avg_s": null,
                 "pace_delta_to_winner_s": null,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:23.367",
+                "q_best_s": 83.367,
                 "q_pos": 11,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 1.672
               },
               {
                 "driver_id": "rafael_camara",
@@ -6278,16 +6278,16 @@
                 "best_lap_rank": 13,
                 "pace_avg_s": null,
                 "pace_delta_to_winner_s": null,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:23.863",
+                "q_best_s": 83.863,
                 "q_pos": 15,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 2.168
               }
             ],
             "teammate_delta_s": null,
             "teammate_faster": null,
             "best_q_pos": 11,
-            "best_q_gap_to_pole_s": null,
+            "best_q_gap_to_pole_s": 1.672,
             "avg_q_pos": 13.0
           },
           {
@@ -7562,10 +7562,10 @@
                 "best_lap_rank": 11,
                 "pace_avg_s": null,
                 "pace_delta_to_winner_s": null,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:23.134",
+                "q_best_s": 83.134,
                 "q_pos": 10,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 1.439
               },
               {
                 "driver_id": "arvid_lindblad",
@@ -7584,16 +7584,16 @@
                 "best_lap_rank": 21,
                 "pace_avg_s": null,
                 "pace_delta_to_winner_s": null,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:23.032",
+                "q_best_s": 83.032,
                 "q_pos": 8,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 1.337
               }
             ],
             "teammate_delta_s": null,
             "teammate_faster": null,
             "best_q_pos": 8,
-            "best_q_gap_to_pole_s": null,
+            "best_q_gap_to_pole_s": 1.337,
             "avg_q_pos": 9.0
           },
           {
@@ -8868,10 +8868,10 @@
                 "best_lap_rank": 15,
                 "pace_avg_s": null,
                 "pace_delta_to_winner_s": null,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:23.654",
+                "q_best_s": 83.654,
                 "q_pos": 13,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 1.959
               },
               {
                 "driver_id": "hulkenberg",
@@ -8890,16 +8890,16 @@
                 "best_lap_rank": 12,
                 "pace_avg_s": null,
                 "pace_delta_to_winner_s": null,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:23.899",
+                "q_best_s": 83.899,
                 "q_pos": 16,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 2.204
               }
             ],
             "teammate_delta_s": null,
             "teammate_faster": null,
             "best_q_pos": 13,
-            "best_q_gap_to_pole_s": null,
+            "best_q_gap_to_pole_s": 1.959,
             "avg_q_pos": 14.5
           },
           {
@@ -10174,10 +10174,10 @@
                 "best_lap_rank": 9,
                 "pace_avg_s": null,
                 "pace_delta_to_winner_s": null,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:23.659",
+                "q_best_s": 83.659,
                 "q_pos": 14,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 1.964
               },
               {
                 "driver_id": "gasly",
@@ -10196,16 +10196,16 @@
                 "best_lap_rank": 10,
                 "pace_avg_s": null,
                 "pace_delta_to_winner_s": null,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:23.568",
+                "q_best_s": 83.568,
                 "q_pos": 12,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 1.873
               }
             ],
             "teammate_delta_s": null,
             "teammate_faster": null,
             "best_q_pos": 12,
-            "best_q_gap_to_pole_s": null,
+            "best_q_gap_to_pole_s": 1.873,
             "avg_q_pos": 13.0
           },
           {
@@ -11480,10 +11480,10 @@
                 "best_lap_rank": 17,
                 "pace_avg_s": null,
                 "pace_delta_to_winner_s": null,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:24.370",
+                "q_best_s": 84.37,
                 "q_pos": 17,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 2.675
               },
               {
                 "driver_id": "albon",
@@ -11502,16 +11502,16 @@
                 "best_lap_rank": 16,
                 "pace_avg_s": null,
                 "pace_delta_to_winner_s": null,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:24.552",
+                "q_best_s": 84.552,
                 "q_pos": 18,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 2.857
               }
             ],
             "teammate_delta_s": null,
             "teammate_faster": null,
             "best_q_pos": 17,
-            "best_q_gap_to_pole_s": null,
+            "best_q_gap_to_pole_s": 2.675,
             "avg_q_pos": 17.5
           },
           {
@@ -12786,10 +12786,10 @@
                 "best_lap_rank": 18,
                 "pace_avg_s": null,
                 "pace_delta_to_winner_s": null,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:25.799",
+                "q_best_s": 85.799,
                 "q_pos": 22,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 4.104
               },
               {
                 "driver_id": "bottas",
@@ -12808,16 +12808,16 @@
                 "best_lap_rank": 22,
                 "pace_avg_s": null,
                 "pace_delta_to_winner_s": null,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:25.363",
+                "q_best_s": 85.363,
                 "q_pos": 21,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 3.668
               }
             ],
             "teammate_delta_s": null,
             "teammate_faster": null,
             "best_q_pos": 21,
-            "best_q_gap_to_pole_s": null,
+            "best_q_gap_to_pole_s": 3.668,
             "avg_q_pos": 21.5
           },
           {
@@ -14092,10 +14092,10 @@
                 "best_lap_rank": 19,
                 "pace_avg_s": null,
                 "pace_delta_to_winner_s": null,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:24.710",
+                "q_best_s": 84.71,
                 "q_pos": 19,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 3.015
               },
               {
                 "driver_id": "stroll",
@@ -14114,16 +14114,16 @@
                 "best_lap_rank": 20,
                 "pace_avg_s": null,
                 "pace_delta_to_winner_s": null,
-                "q_best_str": "",
-                "q_best_s": null,
+                "q_best_str": "1:25.250",
+                "q_best_s": 85.25,
                 "q_pos": 20,
-                "q_gap_to_pole_s": null
+                "q_gap_to_pole_s": 3.555
               }
             ],
             "teammate_delta_s": null,
             "teammate_faster": null,
             "best_q_pos": 19,
-            "best_q_gap_to_pole_s": null,
+            "best_q_gap_to_pole_s": 3.015,
             "avg_q_pos": 19.5
           },
           {
