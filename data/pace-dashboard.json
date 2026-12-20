@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-13T21:02:48+00:00",
+  "generated_utc": "2026-12-20T21:02:25+00:00",
   "methodology": "Per-team pace statistics derived from official race classification + qualifying JSONs. Pace = total_race_time / laps_completed, where total_race_time is reconstructed from winner_time + gap_to_winner. Only drivers who Finished contribute to pace aggregates. DNFs, +N Lap, and 107% classified drivers carry no pace figure. Best Q time is the best of Q3 (or Q2 / Q1 if no Q3). This is RACE AVERAGE pace; stint-level analysis (e.g. tyre-offset) requires per-lap telemetry, which is not available from Jolpica. See also: OpenF1 laps/stints endpoints currently return 404 for 2026 sessions; revisit when available.",
   "rounds_covered": [
     {

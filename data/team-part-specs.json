@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-13T21:03:26.701673+00:00",
+  "generated_utc": "2026-12-20T21:05:02.224682+00:00",
   "methodology": "Verbatim article paragraphs are sent to minimax-m3 (via ollama-cloud) for structured spec extraction. The LLM is asked to identify the team's specific technical specification or design change for each (team, part) pair. Specs are rejected if the LLM's confidence is below 0.35, if the spec text doesn't mention the team or the part, or if the article text doesn't actually support the claim. (team, part) pairs without a valid spec are simply absent from the output. The page falls back to the regulation-level INTERPRETATION_DEFAULT for those pairs.",
   "llm": {
     "provider": "ollama-cloud",
@@ -8,5 +8,58 @@
   },
   "sources_crawled": 40,
   "sources_failed": 1,
-  "specs": []
+  "specs": [
+    {
+      "team_id": "alpine",
+      "part_id": "powerUnit",
+      "spec": "Alpine did not have the latest engine spec available during pre-season testing and will receive it in time for the Melbourne race, with Colapinto hinting Mercedes has a surprise in store for the team.",
+      "advantage_or_issue": "issue",
+      "confidence": 0.7,
+      "source": {
+        "outlet": "F1 Technical",
+        "author": "f1technical forum contributors",
+        "date": "2026-06-08",
+        "url": "https://www.f1technical.net/forum/viewtopic.php?t=32486"
+      }
+    },
+    {
+      "team_id": "ferrari",
+      "part_id": "diffuser",
+      "spec": "Diffuser features a hole (similar to Mercedes' design), visible from rear diffuser shots on the SF-26, indicating design convergence with Mercedes' approach.",
+      "advantage_or_issue": "stated",
+      "confidence": 0.5,
+      "source": {
+        "outlet": "F1 Technical",
+        "author": "f1technical forum contributors",
+        "date": "2026-06-08",
+        "url": "https://www.f1technical.net/forum/viewtopic.php?t=32455"
+      }
+    },
+    {
+      "team_id": "haas",
+      "part_id": "powerUnit",
+      "spec": "Uses the Ferrari engine and gearbox, but not the Ferrari gearbox casing and rear suspension, indicating Haas designed or sourced its own gearbox casing and rear suspension components.",
+      "advantage_or_issue": "stated",
+      "confidence": 0.6,
+      "source": {
+        "outlet": "F1 Technical",
+        "author": "f1technical forum contributors",
+        "date": "2026-06-08",
+        "url": "https://www.f1technical.net/forum/viewtopic.php?t=32468"
+      }
+    },
+    {
+      "team_id": "red_bull",
+      "part_id": "powerUnit",
+      "spec": "New Red Bull Ford power unit for the 2026 regulations era, described by Technical Director Pierre Wache as \"very, very promising\"; the unit must operate within the new regulation framework limiting ICE peak power to 500bhp.",
+      "advantage_or_issue": "advantage",
+      "confidence": 0.6,
+      "source": {
+        "outlet": "F1 Technical",
+        "author": "f1technical forum contributors",
+        "date": "2026-06-08",
+        "url": "https://www.f1technical.net/forum/viewtopic.php?t=32417"
+      }
+    }
+  ]
 }
