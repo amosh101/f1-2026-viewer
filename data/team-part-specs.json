@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-20T21:05:02.224682+00:00",
+  "generated_utc": "2026-12-27T21:04:25.316181+00:00",
   "methodology": "Verbatim article paragraphs are sent to minimax-m3 (via ollama-cloud) for structured spec extraction. The LLM is asked to identify the team's specific technical specification or design change for each (team, part) pair. Specs are rejected if the LLM's confidence is below 0.35, if the spec text doesn't mention the team or the part, or if the article text doesn't actually support the claim. (team, part) pairs without a valid spec are simply absent from the output. The page falls back to the regulation-level INTERPRETATION_DEFAULT for those pairs.",
   "llm": {
     "provider": "ollama-cloud",
@@ -12,9 +12,9 @@
     {
       "team_id": "alpine",
       "part_id": "powerUnit",
-      "spec": "Alpine did not have the latest engine spec available during pre-season testing and will receive it in time for the Melbourne race, with Colapinto hinting Mercedes has a surprise in store for the team.",
-      "advantage_or_issue": "issue",
-      "confidence": 0.7,
+      "spec": "Alpine was running an older Mercedes power unit spec during pre-season testing and will receive the latest engine specification in time for the Melbourne race, with Colapinto indicating Mercedes has a 'surprise' prepared for them.",
+      "advantage_or_issue": "advantage",
+      "confidence": 0.85,
       "source": {
         "outlet": "F1 Technical",
         "author": "f1technical forum contributors",
@@ -23,9 +23,22 @@
       }
     },
     {
+      "team_id": "audi",
+      "part_id": "powerUnit",
+      "spec": "Entered as a works team with its own power unit, marking Audi's debut as an engine manufacturer in Formula One coinciding with the 2026 engine regulation changes.",
+      "advantage_or_issue": "stated",
+      "confidence": 0.7,
+      "source": {
+        "outlet": "Wikipedia",
+        "author": "Wikipedia editors",
+        "date": "2026-06-08",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    },
+    {
       "team_id": "ferrari",
       "part_id": "diffuser",
-      "spec": "Diffuser features a hole (similar to Mercedes' design), visible from rear diffuser shots on the SF-26, indicating design convergence with Mercedes' approach.",
+      "spec": "Diffuser featuring a hole (similar in concept to Mercedes' design), visible in rear diffuser shots of the SF-26, indicating design convergence with Mercedes in this area.",
       "advantage_or_issue": "stated",
       "confidence": 0.5,
       "source": {
@@ -37,10 +50,10 @@
     },
     {
       "team_id": "haas",
-      "part_id": "powerUnit",
-      "spec": "Uses the Ferrari engine and gearbox, but not the Ferrari gearbox casing and rear suspension, indicating Haas designed or sourced its own gearbox casing and rear suspension components.",
+      "part_id": "suspR",
+      "spec": "Haas did not use Ferrari's rear suspension design, instead developing their own rear suspension rather than purchasing the Ferrari rear suspension component.",
       "advantage_or_issue": "stated",
-      "confidence": 0.6,
+      "confidence": 0.5,
       "source": {
         "outlet": "F1 Technical",
         "author": "f1technical forum contributors",
@@ -51,14 +64,14 @@
     {
       "team_id": "red_bull",
       "part_id": "powerUnit",
-      "spec": "New Red Bull Ford power unit for the 2026 regulations era, described by Technical Director Pierre Wache as \"very, very promising\"; the unit must operate within the new regulation framework limiting ICE peak power to 500bhp.",
-      "advantage_or_issue": "advantage",
-      "confidence": 0.6,
+      "spec": "Power unit supplied via Red Bull Powertrains in partnership with Ford, which returned to F1 as an engine supplier for the first time since 2004.",
+      "advantage_or_issue": "stated",
+      "confidence": 0.7,
       "source": {
-        "outlet": "F1 Technical",
-        "author": "f1technical forum contributors",
+        "outlet": "Wikipedia",
+        "author": "Wikipedia editors",
         "date": "2026-06-08",
-        "url": "https://www.f1technical.net/forum/viewtopic.php?t=32417"
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
       }
     }
   ]
